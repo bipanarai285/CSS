@@ -1,0 +1,36 @@
+.button {
+    background-color: cadetblue;
+    border: 1px solid black;
+    border-radius: 5%;
+}
+.button:hover{
+    background-color: blueviolet;
+    color: black;
+}
+.form {
+    background-color: bisque;
+    color: red;
+
+}
+/* For pseudo element we use :: */
+#first-para::first-line {
+    font-style: italic;
+    font-size: 25px;
+    color: red;
+
+}
+p::first-letter{
+    font-style: italic;
+    font-weight: bold;
+    font-size: 40px;
+    color: blue;
+}
+a[target]{
+    color: green;
+    font-size: 30px;
+    font-weight: bold;
+}
+[title~=]{
+    color: blue;
+    
+}
